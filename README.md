@@ -1,6 +1,6 @@
 # Meta 調閱 IP 轉換工具
 
-把 Meta（Facebook）回覆的調閱資料 `index.html` 中的登入 IP 與時間，轉成向電信業者調閱的格式。
+把 Meta（Facebook、Threads、Instagram）回覆的調閱資料 `index.html` 中的登入 IP 與時間，轉成向電信業者調閱的格式。
 
 ## 線上使用
 
