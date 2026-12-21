@@ -6,7 +6,7 @@
 
 開啟[**Meta調閱IP轉換工具**](https://powber-21.github.io/meta-ip-converter/)
 
-也可以下載`index.html`，用瀏覽器直接開啟（可離線使用）。
+或者也可以下載`index.html`，用瀏覽器直接開啟（可離線使用）。
 
 ## 轉換規則
 
